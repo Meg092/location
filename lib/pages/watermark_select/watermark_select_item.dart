@@ -141,7 +141,7 @@ class WatermarkSelectItemFour extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
             ),
             const Divider(
-              height: 20,
+              height: 12,
               color: Colors.white,
             ),
            const Align(

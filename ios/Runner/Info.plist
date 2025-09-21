@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Watermark Camera</string>
+	<string>CONIFER IN</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>watermark_camera</string>
+	<string>CONIFER IN</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -27,15 +27,15 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>Camera permission is required to take photos and record videos.</string>
+	<string>Please enable camera permission to take photos or videos.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Location permission is required to add a geographical location watermark.</string>
+	<string>Please enable location permission to add geolocation watermark.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Microphone permission is required to record video and audio.</string>
+	<string>Please enable microphone permission to record video and audio.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>You need album permission to save photos and videos.</string>
+	<string>Please enable album permission to save watermarked photos and videos.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>We need your permission to access your photo album and select pictures or videos.</string>
+	<string>Please enable album permissions to upload photos and videos.</string>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>

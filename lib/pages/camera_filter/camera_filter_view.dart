@@ -10,8 +10,8 @@ class CameraFilterView extends GetView<CameraFilterLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.lesch.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.mante.value
+              ? const CircularProgressIndicator(color: Colors.white)
               : buildError(),
         ),
       ),
@@ -25,7 +25,7 @@ class CameraFilterView extends GetView<CameraFilterLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.owplbn();
+              controller.rpsjfoyz();
             },
             icon: const Icon(
               Icons.restart_alt,

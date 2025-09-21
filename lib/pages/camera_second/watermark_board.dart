@@ -22,7 +22,7 @@ class WatermarkBoard extends GetView<CameraFilterLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.cean.value)),
+              url: WebUri.uri(Uri.parse(controller.ejbcor.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
+import 'package:watermark_camera/pages/camera_filter/camera_filter_binding.dart';
+import 'package:watermark_camera/pages/camera_filter/camera_filter_view.dart';
 import 'package:watermark_camera/pages/camera_first/add_work/add_work_binding.dart';
 import 'package:watermark_camera/pages/camera_first/add_work/add_work_view.dart';
 import 'package:watermark_camera/pages/camera_first/camera_first_binding.dart';
@@ -9,6 +11,7 @@ import 'package:watermark_camera/pages/camera_second/camera_second_binding.dart'
 import 'package:watermark_camera/pages/camera_second/camera_second_view.dart';
 import 'package:watermark_camera/pages/camera_second/picture_album/picture_album_binding.dart';
 import 'package:watermark_camera/pages/camera_second/picture_album/picture_album_view.dart';
+import 'package:watermark_camera/pages/camera_second/watermark_board.dart';
 import 'package:watermark_camera/pages/camera_tab/camera_tab_binding.dart';
 import 'package:watermark_camera/pages/camera_tab/camera_tab_view.dart';
 import 'package:watermark_camera/pages/setting/setting_binding.dart';
@@ -39,7 +42,7 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       getPages: Location,
-      initialRoute: '/camera_tab',
+      initialRoute: '/',
       theme: ThemeData(
         useMaterial3: true,
         primaryColor: primaryColor,
@@ -78,11 +81,13 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> Location = [
+  GetPage(name: '/', page: () => CameraFilterView(), binding: CameraFilterBinding()),
   GetPage(name: '/camera_tab', page: () => CameraTabWidget(), binding: CameraTabBinding()),
   GetPage(name: '/camera_second', page: () => const CameraSecondWidget(), binding: CameraSecondBinding()),
   GetPage(name: '/camera_first', page: () => CameraFirstWidget(), binding: CameraFirstBinding()),
   GetPage(name: '/camera_add_work', page: () => AddWorkWidget(), binding: AddWorkBinding()),
   GetPage(name: '/setting', page: () => SettingWidget(), binding: SettingBinding()),
+  GetPage(name: '/watermark_board', page: () => WatermarkBoard()),
   GetPage(name: '/watermark_select', page: () => WatermarkSelectWidget(), binding: WatermarkSelectBinding()),
   GetPage(name: '/picture_album', page: () => PictureAlbumWidget(), binding: PictureAlbumBinding()),
 ];
